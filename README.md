@@ -11,7 +11,7 @@ I build small, focused CLI tools for Android security research, APK internals an
 | Project | Description |
 |---|---|
 | **[XMLForge](https://github.com/DEXTOKS-5/XMLForge)** | Android Manifest XML Studio — decode & compile `AndroidManifest.xml` (binary AXML ↔ text XML) with neon CLI, optional `resources.arsc` reference resolution |
-| **ngblock** | NetGuard database manager for Termux — extract domains per UID, block/unblock apps & domains, build hosts files, manage firewall state via sqlite3 |
+| **[ngblock](https://github.com/DEXTOKS-5/ngblock)** | NetGuard database manager for Termux — extract domains per UID, block/unblock apps & domains, build hosts files, manage firewall state via sqlite3 |
 | **jarextract** | Professional JAR extraction & analysis pipeline — verify, hash, extract, classify, decompile (CFR), report |
 
 ---
