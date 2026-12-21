@@ -1,0 +1,47 @@
+# Hi, I'm DexToks 👋
+
+**Android Reverse Engineering • APK / AXML Tooling • Termux Automation**
+
+I build small, focused CLI tools for Android security research, APK internals and Termux workflows.
+
+---
+
+### 🚀 Projects
+
+| Project | Description |
+|---|---|
+| **[XMLForge](https://github.com/DEXTOKS-5/XMLForge)** | Android Manifest XML Studio — decode & compile `AndroidManifest.xml` (binary AXML ↔ text XML) with neon CLI, optional `resources.arsc` reference resolution |
+| **ngblock** | NetGuard database manager for Termux — extract domains per UID, block/unblock apps & domains, build hosts files, manage firewall state via sqlite3 |
+| **jarextract** | Professional JAR extraction & analysis pipeline — verify, hash, extract, classify, decompile (CFR), report |
+
+---
+
+### 🛠️ Tech & Tools
+
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
+![Termux](https://img.shields.io/badge/Termux-000000?style=flat&logo=gnu-bash&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat&logo=sqlite&logoColor=white)
+![Shell](https://img.shields.io/badge/Shell_Script-121011?style=flat&logo=gnu-bash&logoColor=white)
+
+- **Languages:** Java, Shell (bash/fish), SQL, JavaScript (Node.js)
+- **Focus:** AXML/ARSC internals, APK analysis, firewall rule management, Termux tooling
+- **Environment:** Termux on Android, no-root workflows
+
+---
+
+### 📊 GitHub Stats
+
+![DexToks's GitHub stats](https://github-readme-stats.vercel.app/api?username=DEXTOKS-5&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=DEXTOKS-5&layout=compact&theme=tokyonight&hide_border=true)
+
+---
+
+### 📫 Contact
+
+- GitHub: [@DEXTOKS-5](https://github.com/DEXTOKS-5)
+
+---
+
+*"Build small tools that solve real problems."*
