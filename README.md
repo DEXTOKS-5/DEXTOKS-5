@@ -10,6 +10,7 @@ I build small, focused CLI tools for Android security research, APK internals an
 
 | Project | Description |
 |---|---|
+| **[Dex Browser](https://github.com/DEXTOKS-5/Dex-Browser)** | Neon Android browser with built-in no-VPN domain/subdomain blocker and landscape fullscreen video |
 | **[DexGuard](https://github.com/DEXTOKS-5/DexGuard)** | Dark-neon no-root firewall fork — redesigned UI, custom icons & ADB/Termux control interface |
 | **[XMLForge](https://github.com/DEXTOKS-5/XMLForge)** | Android Manifest XML Studio — decode & compile `AndroidManifest.xml` (binary AXML ↔ text XML) with neon CLI, optional `resources.arsc` reference resolution |
 | **[AXML Studio](https://github.com/DEXTOKS-5/AXML-Studio)** | Android app (Gradle) — decode, edit and compile binary AndroidManifest.xml (AXML ⇄ XML) with a neon UI |
